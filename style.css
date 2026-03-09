@@ -1,0 +1,50 @@
+body {
+  background-color: thistle;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  max-width: 500px;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  #submit {
+    padding: 5px;
+    width: 100px;
+    margin-top: 20px;
+  }
+}
+
+button {
+  padding: 5px;
+  width: 100px;
+}
+
+p {
+    color: red;
+    position: absolute;
+    left: 0;
+    top: 30px;
+    font-size: 15px;
+    width: 500px;
+}
+
+label{
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}

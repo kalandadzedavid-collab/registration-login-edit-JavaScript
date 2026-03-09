@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"
+      defer
+    ></script>
+
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <label for="name">Name <input id="name" type="text" />
+      <p class="nameError hidden">name should be at least 2 characters</p>
+      </label>
+      
+      <label for="email">Email <input id="email" type="email" />
+      <p class="emailError hidden">email should include "@itvet.ge"</p>
+      </label>
+      
+      <label for="passwrod">Password <input id="password" type="password" />
+      <p class="passwordError hidden">password should be at least 6 characters</p>
+      </label>
+      
+      <label for="confirmPass">Confirm Password <input id="confirmPass" type="password" />
+      <p class="confirmError hidden">password do not match</p>
+      </label>
+      
+      <input id="submit" type="submit" value="Register"/>
+    </form>
+    <button>Login</button>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"
+      defer
+    ></script>
+    <script src="./account.js" defer></script>
+    <link rel="stylesheet" href="./account.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1></h1>
+    <h2></h2>
+    <button class="Edit">Edit user</button>
+    <div>
+        <form>
+             <input
+        type="text"
+        id="name"
+        class="hidden"
+        placeholder="change your name"
+      />
+      <input
+        type="text"
+        id="email"
+        class="hidden"
+        placeholder="change your email"
+      />
+      <input type="submit" placeholder="save you changes" id="save" class="hidden">
+        </form>
+     
+    </div>
+
+    <button class="logout">Log out</button>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+.hidden {
+  display: none;
+}
+
+div {
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 200px;
+
+  #save {
+    width: 70px;
+  }
+}
